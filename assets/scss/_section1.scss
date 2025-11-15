@@ -1,0 +1,259 @@
+@use "breakpoints";
+@use "variables";
+
+.wrapper {
+  .section-1 {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    // display: none;
+
+    @include breakpoints.respond-to("bp2") {
+      position: relative;
+      height: initial;
+      width: 20%;
+    }
+
+    .menu-container {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+
+      .logo {
+        width: 40%;
+        margin: 0 auto;
+        cursor: url(assets/img/logo/Dirk-Logo-grey-small.png) 15 15, pointer;
+
+        @include breakpoints.respond-to("bp1.25") {
+          max-width: 24%;
+        }
+
+        @include breakpoints.respond-to("bp1.5") {
+          max-width: 24%;
+        }
+
+        @include breakpoints.respond-to("bp2") {
+          max-width: 44%;
+        }
+
+        // @include respond-to("bp1.5") {
+        //   width: 100%;
+        // }
+
+        img {
+          width: 100%;
+        }
+
+        h2 {
+          position: relative;
+          width: 100%;
+          top: -0.5em;
+          font-size: 0.9em;
+          font-weight: 400;
+          text-align: center;
+          text-transform: uppercase;
+          color: variables.$secondary-color;
+          letter-spacing: 0.05em;
+          transition: all 1s ease-in-out;
+
+          @include breakpoints.respond-to("bp1.5") {
+            letter-spacing: -0.05em;
+            font-size: 1em;
+          }
+
+          @include breakpoints.respond-to("bp2") {
+            font-size: 0.5em;
+          }
+
+          @include breakpoints.respond-to("bp3") {
+            font-size: 1em;
+          }
+        }
+      }
+
+      .ball {
+        border-radius: 25px;
+        width: 50px;
+        height: 50px;
+        background: variables.$main-color;
+        opacity: 50%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: transform 1s;
+      }
+
+      .menu {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 40%;
+        margin: 0 auto;
+
+        @include breakpoints.respond-to("bp1") {
+        }
+
+        @include breakpoints.respond-to("bp2") {
+          width: 100%;
+          margin: 0.5em 0;
+        }
+
+        @include breakpoints.respond-to("bp3") {
+          margin: 1.5em 0;
+        }
+
+        ul {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          align-items: center;
+          padding-top: 0.25em;
+
+          @include breakpoints.respond-to("bp1.5") {
+            width: 100%;
+            flex: 1;
+          }
+
+          @include breakpoints.respond-to("bp2") {
+          }
+
+          li {
+            position: relative;
+            width: 100%;
+            margin: 0.5em 0;
+
+            @include breakpoints.respond-to("bp1.5") {
+              margin: 0.5em 0;
+            }
+
+            @include breakpoints.respond-to("bp2") {
+              margin: 0;
+            }
+
+            button {
+              display: block;
+              width: 100%;
+              font-size: 1.15em;
+              color: variables.$secondary-color;
+              text-align: center;
+              text-transform: uppercase;
+              border-radius: 10px;
+              padding: 0.35em 0.5em;
+              background-color: rgba(
+                $color: variables.$secondary-color,
+                $alpha: 0.25
+              );
+              transition: all 1s ease-in-out;
+
+              @include breakpoints.respond-to("bp1.5") {
+                letter-spacing: 0.25em;
+                padding: 1em;
+              }
+
+              @include breakpoints.respond-to("bp2") {
+                width: fit-content;
+                font-size: 1em;
+                font-weight: 700;
+                background-color: transparent;
+                margin: 0 auto;
+                padding: 1em 0.5em;
+                border-bottom: 1px solid variables.$secondary-color;
+                border-radius: 0;
+              }
+
+              @include breakpoints.respond-to("bp3") {
+                padding: 2em 0;
+              }
+
+              a {
+                &:hover {
+                  cursor: url(assets/img/logo/Dirk-Logo-grey-small.png) 15 15,
+                    pointer;
+                  color: variables.$text-color;
+                }
+              }
+
+              &:hover {
+                cursor: url(assets/img/logo/Dirk-Logo-grey-small.png) 15 15,
+                  pointer;
+                color: variables.$text-color;
+              }
+            }
+
+            @include breakpoints.respond-to("bp2") {
+            }
+          }
+        }
+        .social {
+          position: relative;
+          display: flex;
+          justify-content: space-between;
+
+          i {
+            display: block;
+            font-size: variables.$icon-size-small;
+            color: variables.$secondary-color;
+            transition: all 1s ease-in-out;
+
+            @include breakpoints.respond-to("bp1.5") {
+              font-size: variables.$icon-size-medium;
+            }
+
+            @include breakpoints.respond-to("bp2") {
+              margin-top: 0.5em;
+
+              &:hover {
+                cursor: url(assets/img/logo/Dirk-Logo-grey-small.png) 15 15,
+                  pointer;
+                color: variables.$text-color;
+              }
+            }
+          }
+
+          @include breakpoints.respond-to("bp2") {
+            flex-direction: column;
+            align-items: center;
+          }
+        }
+      }
+    }
+
+    footer {
+      width: 100%;
+      margin: 1em 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 1));
+      background-color: rgba($color: variables.$neutral-color, $alpha: 0.25);
+
+      a {
+        p {
+          font-size: 0.75em;
+          font-weight: 300;
+          letter-spacing: 0.15em;
+          color: variables.$text-color;
+          text-align: center;
+
+          span {
+            position: relative;
+            display: inline;
+            right: 300%;
+            color: variables.$secondary-color;
+            transition: all 1s ease-in-out;
+            transition-delay: 1.2s;
+          }
+
+          .animate-span {
+            right: 0;
+            color: variables.$text-color;
+          }
+        }
+      }
+    }
+  }
+}

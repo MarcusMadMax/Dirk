@@ -1,0 +1,88 @@
+@use "assets/scss/variables";
+@use "assets/scss/reboot";
+@use "assets/scss/breakpoints";
+@use "assets/scss/section1";
+@use "assets/scss/section2-7";
+@use "assets/scss/section8";
+@use "assets/scss/section9";
+@use "assets/scss/section10";
+@use "assets/scss/add-on-classes";
+
+.wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.section-1,
+.section-2,
+.section-3,
+.section-4,
+.section-5,
+.section-6,
+.section-7,
+.section-8,
+.section-9,
+.section-10 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 1s ease-in-out;
+
+  .no-caption-arrow,
+  .slider-arrow,
+  .arrow {
+    i {
+      font-size: variables.$arrow-size-small;
+      color: variables.$main-color;
+
+      @include breakpoints.respond-to("bp1.5") {
+        font-size: variables.$arrow-size-medium;
+      }
+    }
+  }
+}
+
+// .cursors {
+//   div {
+//     position: absolute;
+//     z-index: 1000;
+//     top: 5em;
+//     left: 3em;
+//     width: 3em;
+//     height: 3em;
+//     border-radius: 50%;
+//     pointer-events: none;
+//     background-color: green;
+//   }
+// }
+.grecaptcha-badge {
+  display: none !important;
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba($color: #000000, $alpha: 0.7);
+  cursor: pointer;
+  z-index: 50;
+
+  &::before {
+    content: "You've reached the end";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: variables.$neutral-color;
+    font-size: 10em;
+    font-weight: bold;
+    text-align: center;
+  }
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="171.74023"
+   height="94.869141"
+   viewBox="0 0 171.74023 94.869141"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (b8e25be8, 2022-02-05)"
+   sodipodi:docname="window.svg"
+   inkscape:export-filename="/Users/marcuszillner/Sourcetree/dirk-jutzas-portfolio/assets/img/logo/window.png"
+   inkscape:export-xdpi="18.290001"
+   inkscape:export-ydpi="18.290001"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:snap-grids="true"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:zoom="6.8009689"
+     inkscape:cx="85.870117"
+     inkscape:cy="55.506797"
+     inkscape:window-width="1752"
+     inkscape:window-height="1395"
+     inkscape:window-x="21"
+     inkscape:window-y="23"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     inkscape:lockguides="true" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-608.76758,-270.38086)">
+    <path
+       id="rect31"
+       style="opacity:1;fill:#808080;fill-rule:evenodd"
+       d="m 608.76758,272.38086 c 0,13.47851 0,26.95703 0,40.43555 26.95703,0 53.91406,0 80.87109,0 0,-14.14519 0,-28.29037 0,-42.43555 -26.95703,0 -53.91406,0 -80.87109,0 0,0.66667 0,1.33333 0,2 z" />
+    <path
+       id="rect31-2"
+       style="opacity:1;fill:#808080;fill-rule:evenodd"
+       d="m 699.63867,310.81641 c 0,-13.47852 0,-26.95703 0,-40.43555 26.95638,0 53.91276,0 80.86914,0 0,14.14518 0,28.29036 0,42.43555 -26.95638,0 -53.91276,0 -80.86914,0 0,-0.66667 0,-1.33334 0,-2 z" />
+    <path
+       id="rect31-7"
+       style="opacity:1;fill:#808080;fill-rule:evenodd"
+       d="m 608.76758,324.81641 c 0,13.47786 0,26.95573 0,40.43359 26.95703,0 53.91406,0 80.87109,0 0,-14.14453 0,-28.28906 0,-42.43359 -26.95703,0 -53.91406,0 -80.87109,0 0,0.66666 0,1.33333 0,2 z" />
+    <path
+       id="rect31-2-3"
+       style="opacity:1;fill:#808080;fill-rule:evenodd"
+       d="m 699.63867,363.25 c 0,-13.47786 0,-26.95573 0,-40.43359 26.95638,0 53.91276,0 80.86914,0 0,14.14453 0,28.28906 0,42.43359 -26.95638,0 -53.91276,0 -80.86914,0 0,-0.66667 0,-1.33333 0,-2 z" />
+  </g>
+</svg>
